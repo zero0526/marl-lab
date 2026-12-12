@@ -1,0 +1,1 @@
+"""QMIX plugin extension point."""

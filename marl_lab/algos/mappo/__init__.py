@@ -1,0 +1,1 @@
+"""MAPPO plugin extension point."""

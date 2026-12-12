@@ -1,0 +1,1 @@
+"""IPPO plugin extension point."""

@@ -1,0 +1,1 @@
+"""Minimal tag environment example."""

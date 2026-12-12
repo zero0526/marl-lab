@@ -1,0 +1,1 @@
+"""VDN plugin extension point."""

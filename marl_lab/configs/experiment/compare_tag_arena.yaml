@@ -1,0 +1,4 @@
+name: compare_tag_arena
+environment: tag_arena
+algorithms: [ippo, mappo, qmix, vdn]
+seeds: [0, 1, 2, 3, 4]
