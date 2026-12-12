@@ -5,6 +5,7 @@ description = "Modular multi-agent reinforcement learning laboratory built aroun
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+  "flax>=0.12.8",
   "jax>=0.4.30",
   "numpy>=1.26",
   "PyYAML>=6.0",
